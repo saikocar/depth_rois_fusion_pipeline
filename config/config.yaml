@@ -21,7 +21,7 @@ object_on_lanelet_checker:
     marker_on_ns: "objects_on_route"
     marker_off_ns: "objects_off_route"
     
-object_filter_node:
+objects_filter_node:
   ros__parameters:
     input_topic: "/objects_on_route_preprocess"
     output_topic: "/objects_on_route"
